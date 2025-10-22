@@ -1,4 +1,4 @@
-# Robust Optimal Transport (ROT) - Modular Implementation
+# Robust Optimal Transport (ROT)
 
 This repository contains a modular Python implementation of the Robust Optimal Transport algorithm, converted from the original Jupyter notebook implementation.
 
