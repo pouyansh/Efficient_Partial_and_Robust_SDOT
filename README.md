@@ -164,15 +164,6 @@ The modular implementation maintains the same algorithmic complexity as the orig
 - Enhanced visualization capabilities
 - Easier integration into larger projects
 
-## Comparison with Original
-
-This modular version provides the same functionality as `Algo.ipynb` with the following improvements:
-- Clean separation into focused modules
-- Better documentation and type hints
-- More flexible visualization options
-- Easier parameter configuration
-- Optional POT library comparison
-
 ## License
 
 This implementation is based on the research presented in the accompanying paper. Please cite appropriately if using in academic work.
