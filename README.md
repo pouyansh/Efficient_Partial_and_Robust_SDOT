@@ -20,7 +20,6 @@ src/
 
 main.py                        # Example script demonstrating usage
 README.md                      # This file
-Algo.ipynb                     # Original Jupyter notebook
 ```
 
 ## Features
@@ -47,13 +46,9 @@ pot  # For comparison with POT library (install with: pip install pot)
 
 ## Installation
 
-3. Install required dependencies:
+Install required dependencies:
 ```bash
 pip install numpy matplotlib
-```
-
-3. (Optional) Install POT library for comparisons:
-```bash
 pip install pot
 ```
 
@@ -68,9 +63,9 @@ python main.py
 ```
 
 This will:
-1. Generate source points on a 100x100 grid
+1. Generate source points on a 200x200 grid
 2. Create a mass distribution with Gaussian center + exponential noise
-3. Generate 10 target points
+3. Generate 30 target points
 4. Run the ROT algorithm
 5. Display visualizations and statistics
 

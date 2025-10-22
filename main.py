@@ -32,8 +32,8 @@ def main():
     np.random.seed(42)
     
     # Parameters (same as in the notebook)
-    n = 10              # Number of target points
-    grid_size = 100     # Grid size for source points
+    n = 30              # Number of target points
+    grid_size = 200     # Grid size for source points
     delta = 0.2         # Initial delta (not used directly, computed in algorithm)
     lambda_val = 0.3 ** 2  # Lambda parameter
     eps = 1e-8          # Numerical precision
