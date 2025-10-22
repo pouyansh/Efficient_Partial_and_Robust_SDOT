@@ -47,13 +47,7 @@ pot  # For comparison with POT library (install with: pip install pot)
 
 ## Installation
 
-1. Clone the repository:
-```bash
-git clone <repository-url>
-cd Robust_and_Partial_SDOT-main
-```
-
-2. Install required dependencies:
+3. Install required dependencies:
 ```bash
 pip install numpy matplotlib
 ```
